@@ -1,0 +1,268 @@
+html, body, h1, h2, h3, ul, li, a, p, figure {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+    
+body {
+    background-color: #d0f0ff;
+}
+
+header {
+    background-color: #55b1e6;
+    padding-bottom: 5px;
+}
+    
+header img {
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 150px;
+}
+
+header h1{
+    font-size: 200%;
+    color: #25619e;
+    text-align: center;
+}
+
+nav {
+    background-color: #005e75;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-top: 5px solid #ffffff;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: bold;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+nav a:hover {
+    background-color: #55b1e6;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+article {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+article h1 {
+    font-size: 38px;
+    text-align: center;
+}
+
+article h2 {
+    font-size: 30px;
+}
+
+article p {
+    font-size: 24px;
+    text-align: justify;
+}
+
+.index_estilo article section {
+    border: 2px solid #000000;
+    background-color: #c4c4c4;
+    margin-left: 15px;
+    margin-right: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 15px;
+}
+
+.galeria_estilo article section {
+    border: 2px solid #000000;
+    background-color: #c4c4c4;
+    margin-left: 15px;
+    margin-right: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 15px;
+}
+
+figure img {
+    border-radius: 15px;
+    border: 2px solid #000000;
+    margin-top: 20px;
+}
+
+footer {
+    clear: left;
+    background-color: #005e75;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    font-size: 22px;
+}
+
+footer img {
+    width: 150px;
+}
+
+footer hr {
+    border: 3px solid #ffffff;
+}
+
+footer{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer1 {
+    clear: both;
+    margin-top: 10px;
+}
+
+.footer2 {
+    clear: both;
+    margin-top: 50px;
+}
+
+.cajaPlan{
+    border: 2px solid #b40808;
+    background-color: #c4c4c4;
+    width: 31%;
+    margin: 5px;
+    float: left;
+    font-size: 14px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px #000;
+    padding-bottom: 20px;
+}
+
+.foto {
+    width: 100%;
+    float: left;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.textoPlan {
+    font-size: 20px;
+    text-align: center;
+    list-style: none;
+    padding-left: 3px;
+    padding-right: 3px;
+    padding-bottom: 10px;
+}
+
+.textoBtn {
+    font-size: 20px;
+    text-align: center;
+    list-style: none;
+    margin-left: 40px;
+    margin-right: 40px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    border: 2px solid #000000;
+    background-color: #95cee9;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+.textoBtn:hover {
+    background-color: #ffffff;
+    color: #000000;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.control {
+    width: 100%;
+    height: 50px;
+    font-size: 20px;
+    font-style: italic;
+    margin-top: 10px;
+    resize: none;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.controlArea {
+    width: 100%;
+    height: 200px;
+    font-size: 20px;
+    font-style: italic;
+    margin-top: 10px;
+    resize: none;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.boton {
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #000000;
+    color: #ffffff;
+    width: 350px;
+    height: 50px;
+    border-radius: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.boton:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+@media screen and (max-width: 850px) {
+    header img {
+        width: 100px;
+    }
+
+    article {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    nav a {
+        font-size: 15px;
+        padding-left: 5px;
+        padding-right: 10px;
+    }
+
+    article p {
+        font-size: 18px;
+    }
+
+    footer {
+        font-size: 18px;
+    }
+
+    footer img {
+        width: 100px;
+    }
+
+    .cajaPlan {
+        width: 100%;
+        margin: 5px;
+        clear: both;
+    }
+
+    .foto {
+        width: 100%;
+        clear: both;
+    }
+}

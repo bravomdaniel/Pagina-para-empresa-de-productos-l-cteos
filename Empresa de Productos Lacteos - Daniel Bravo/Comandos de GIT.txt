@@ -1,0 +1,143 @@
+🔹 Configuración básica
+git config --global user.name "Tu Nombre" (define tu nombre de usuario)
+git config --global user.email "tu@email.com" (define tu correo)
+git config --list (muestra la configuración actual)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Inicialización y clonación
+git init (inicializa un repositorio Git en la carpeta actual)
+git clone <url> (clona un repositorio remoto a tu máquina)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Estado y cambios
+git status (muestra el estado de los archivos: modificados, en staging, etc.)
+git add <archivo> (agrega un archivo al área de preparación)
+git add . (agrega todos los archivos al staging)
+git restore <archivo> (revierte cambios en un archivo no confirmado)
+git diff (muestra diferencias entre cambios no confirmados)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Commits
+git commit -m "mensaje" (guarda los cambios en el historial con un mensaje)
+git commit -am "mensaje" (agrega y hace commit de archivos modificados)
+git commit --amend (modifica el último commit)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Historial
+git log (muestra el historial de commits)
+git log --oneline (historial resumido en una línea por commit)
+git show <commit> (muestra detalles de un commit específico)
+git blame <archivo> (muestra quién modificó cada línea de un archivo)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Ramas (branches)
+git branch (lista las ramas)
+git branch <nombre> (crea una nueva rama)
+git checkout <rama> (cambia a una rama)
+git checkout -b <rama> (crea y cambia a una nueva rama)
+git switch <rama> (cambia de rama, alternativa moderna)
+git switch -c <rama> (crea y cambia de rama)
+git branch -d <rama> (elimina una rama)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Fusión y rebase
+git merge <rama> (fusiona otra rama en la actual)
+git rebase <rama> (reaplica commits sobre otra base)
+git rebase -i HEAD~n (rebase interactivo de los últimos n commits)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Trabajo con repositorios remotos
+git remote add origin <url> (agrega un repositorio remoto)
+git remote -v (lista los remotos)
+git fetch (descarga cambios del remoto sin fusionarlos)
+git pull (descarga y fusiona cambios del remoto)
+git push (sube cambios al repositorio remoto)
+git push origin <rama> (sube una rama específica)
+git push -u origin <rama> (sube y establece upstream)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Stash (guardar cambios temporalmente)
+git stash (guarda cambios sin hacer commit)
+git stash list (lista los stashes)
+git stash apply (recupera el último stash)
+git stash pop (recupera y elimina el stash)
+git stash drop (elimina un stash)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Etiquetas (tags)
+git tag (lista etiquetas)
+git tag <nombre> (crea una etiqueta)
+git tag -a <nombre> -m "mensaje" (crea una etiqueta anotada)
+git push origin <tag> (sube una etiqueta)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Deshacer cambios
+git reset <archivo> (quita un archivo del staging)
+git reset --hard (revierte todo al último commit ⚠️ elimina cambios)
+git revert <commit> (crea un commit que deshace otro)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Limpieza
+git clean -f (elimina archivos no rastreados)
+git clean -fd (elimina archivos y carpetas no rastreadas)
+
+-----------------------------------------------------------------------------------------
+
+🔹 Otros útiles
+git mv <origen> <destino> (renombra o mueve archivos)
+git rm <archivo> (elimina un archivo del repositorio)
+git help <comando> (muestra ayuda de un comando)
+git shortlog (resumen de commits por autor)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
